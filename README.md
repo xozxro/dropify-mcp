@@ -241,12 +241,14 @@ curl -H "Authorization: Bearer YOUR_TOKEN" "https://production.dropify.cloud/api
 
 ```
 npm install
-npm run build
+npm run compile
 npm test
 ```
 
 `dist/` is committed so `npx github:xozxro/dropify-mcp` starts without a build step.
-Run `npm run build` and commit the result after changing `src/`.
+The compile step also bundles the libraries into `dist/index.js`, so installs fetch no packages.
+Keep them in `devDependencies`, and add no `build` or `prepare` script: npm would reinstall everything.
+Run `npm run compile` and commit the result after changing `src/`.
 
 ## Links and support
 
