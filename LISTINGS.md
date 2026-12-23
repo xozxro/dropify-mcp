@@ -13,7 +13,7 @@ Copy for MCP directories and registries.
 - **License:** MIT
 - **Transport:** streamable HTTP (hosted), or stdio on Node 20+
 - **Hosted URL:** `https://production.dropify.cloud/api/v1/mcp`
-- **Run:** `npx -y github:xozxro/dropify-mcp`
+- **Run:** `npx -y dropify-mcp`
 - **Auth:** a Dropify token as a Bearer header, or `DROPIFY_TOKEN` locally; none for keyless tools
 - **Topics:** dropify, mcp, mcp-server, model-context-protocol, remote-mcp-server, api, rest-api, openapi, product-data, ecommerce, price-tracking, inventory, restock-alerts, merch, merch-alerts, music, ai-agents, claude, chatgpt, cursor, gemini-cli-extension
 

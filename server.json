@@ -3,7 +3,7 @@
   "name": "io.github.xozxro/dropify-mcp",
   "title": "Dropify",
   "description": "Dropify is merch drop and restock alerts for artist and brand stores.",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "websiteUrl": "https://dropify.cloud",
   "icons": [
     {
@@ -18,9 +18,27 @@
   },
   "packages": [
     {
+      "registryType": "npm",
+      "identifier": "dropify-mcp",
+      "version": "0.2.3",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "DROPIFY_TOKEN",
+          "description": "Optional. Adds the 7 token tools to the 3 that work without one. Tokens come with All Access. Create one at https://app.dropify.cloud/developers.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    },
+    {
       "registryType": "mcpb",
-      "identifier": "https://github.com/xozxro/dropify-mcp/releases/download/v0.2.2/dropify-mcp-0.2.2.mcpb",
-      "fileSha256": "36d399c5ba2321e1a282fa25c780d762ba41706eb9baeba2d16110c462b9bf95",
+      "identifier": "https://github.com/xozxro/dropify-mcp/releases/download/v0.2.3/dropify-mcp-0.2.3.mcpb",
+      "fileSha256": "baa7aca39b75200996f465c2522747b822871f60f5f65c726b89852d311d56ef",
       "transport": {
         "type": "stdio"
       },

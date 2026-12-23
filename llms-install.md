@@ -11,7 +11,7 @@ Add this entry to the MCP settings file (`cline_mcp_settings.json`):
   "mcpServers": {
     "dropify": {
       "command": "npx",
-      "args": ["-y", "github:xozxro/dropify-mcp"],
+      "args": ["-y", "dropify-mcp"],
       "env": {
         "DROPIFY_TOKEN": "YOUR_TOKEN"
       },

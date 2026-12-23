@@ -1,13 +1,13 @@
 {
   "name": "dropify",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "The hub for official-store product data: prices, stock and restocks on merch products. Product tools need a Dropify token.",
   "mcpServers": {
     "dropify": {
       "command": "npx",
       "args": [
         "-y",
-        "github:xozxro/dropify-mcp"
+        "dropify-mcp"
       ],
       "env": {
         "DROPIFY_TOKEN": "$DROPIFY_TOKEN"

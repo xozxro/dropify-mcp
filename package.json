@@ -1,9 +1,10 @@
 {
   "name": "dropify-mcp",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "The hub for official-store product data. Prices, stock, restocks and new drops on merch products, by API or MCP.",
   "license": "MIT",
   "type": "module",
+  "mcpName": "io.github.xozxro/dropify-mcp",
   "bin": {
     "dropify-mcp": "dist/index.js"
   },

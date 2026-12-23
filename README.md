@@ -16,7 +16,7 @@ Everything is read-only.
 | | Hosted server | Local server |
 | --- | --- | --- |
 | Runs | On Dropify, over streamable HTTP | On your machine, over stdio |
-| Address | `https://production.dropify.cloud/api/v1/mcp` | `npx -y github:xozxro/dropify-mcp` |
+| Address | `https://production.dropify.cloud/api/v1/mcp` | `npx -y dropify-mcp` |
 | Tools | 7, and all need a token | 10: the same 7, plus 3 that work without a token |
 | Needs | A Dropify token | Node 20+, and a token for the token tools |
 
@@ -158,7 +158,7 @@ Add to `claude_desktop_config.json`:
   "mcpServers": {
     "dropify": {
       "command": "npx",
-      "args": ["-y", "github:xozxro/dropify-mcp"],
+      "args": ["-y", "dropify-mcp"],
       "env": {
         "DROPIFY_TOKEN": "YOUR_TOKEN"
       }
@@ -181,7 +181,7 @@ Add to `~/.cursor/mcp.json`, or `.cursor/mcp.json` in a project:
   "mcpServers": {
     "dropify": {
       "command": "npx",
-      "args": ["-y", "github:xozxro/dropify-mcp"],
+      "args": ["-y", "dropify-mcp"],
       "env": {
         "DROPIFY_TOKEN": "YOUR_TOKEN"
       }
@@ -199,7 +199,7 @@ Add this to `cline_mcp_settings.json`:
   "mcpServers": {
     "dropify": {
       "command": "npx",
-      "args": ["-y", "github:xozxro/dropify-mcp"],
+      "args": ["-y", "dropify-mcp"],
       "env": {
         "DROPIFY_TOKEN": "YOUR_TOKEN"
       },
@@ -212,8 +212,19 @@ Add this to `cline_mcp_settings.json`:
 ### Claude Code, local
 
 ```
-claude mcp add --env DROPIFY_TOKEN=YOUR_TOKEN --transport stdio dropify -- npx -y github:xozxro/dropify-mcp
+claude mcp add --env DROPIFY_TOKEN=YOUR_TOKEN --transport stdio dropify -- npx -y dropify-mcp
 ```
+
+### Codex
+
+```toml
+[mcp_servers.dropify]
+command = "npx"
+args = ["-y", "dropify-mcp"]
+startup_timeout_sec = 60
+```
+
+Codex gives a server 10 seconds to start. The first run downloads the package, so the line above allows 60.
 
 ### Gemini CLI
 
@@ -245,7 +256,7 @@ npm run compile
 npm test
 ```
 
-`dist/` is committed so `npx github:xozxro/dropify-mcp` starts without a build step.
+`dist/` is committed, so a git install starts without a build step.
 The compile step also bundles the libraries into `dist/index.js`, so installs fetch no packages.
 Keep them in `devDependencies`, and add no `build` or `prepare` script: npm would reinstall everything.
 Run `npm run compile` and commit the result after changing `src/`.
