@@ -2,7 +2,7 @@
 
 # Dropify MCP server
 
-The hub for official-store product data. Prices, stock, restocks and new drops on 500k+ merch products, by API or MCP.
+The hub for official-store product data. Prices, stock, restocks and new drops on merch products, by API or MCP.
 
 An MCP server for [Dropify](https://dropify.cloud).
 Dropify tracks official artist and brand merch stores.
