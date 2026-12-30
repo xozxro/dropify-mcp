@@ -2,7 +2,7 @@
 
 # Dropify MCP server
 
-[![xozxro/dropify-mcp MCP server](https://glama.ai/mcp/servers/xozxro/dropify-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xozxro/dropify-mcp)
+[![xozxro/dropify-mcp MCP server](https://glama.ai/mcp/servers/xozxro/dropify-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xozxro/dropify-mcp) [![Emerging in Awesome AI Agents](https://img.shields.io/badge/Emerging_in-Awesome_AI_Agents-0969da)](https://nipunaranasinghe.github.io/awesome-ai-agents/#emerging?q=Dropify%20MCP)
 
 The hub for official-store product data. Prices, stock, restocks and new drops on merch products, by API or MCP.
 
