@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.xozxro/dropify-mcp",
   "title": "Dropify",
-  "description": "Dropify is merch drop and restock alerts for artist and brand stores.",
-  "version": "0.2.3",
+  "description": "Official artist and brand merch stores: stock, restocks and drop alerts in seconds, from Dropify.",
+  "version": "0.2.4",
   "websiteUrl": "https://dropify.cloud",
   "icons": [
     {
@@ -20,7 +20,7 @@
     {
       "registryType": "npm",
       "identifier": "dropify-mcp",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -37,8 +37,8 @@
     },
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/xozxro/dropify-mcp/releases/download/v0.2.3/dropify-mcp-0.2.3.mcpb",
-      "fileSha256": "baa7aca39b75200996f465c2522747b822871f60f5f65c726b89852d311d56ef",
+      "identifier": "https://github.com/xozxro/dropify-mcp/releases/download/v0.2.4/dropify-mcp-0.2.4.mcpb",
+      "fileSha256": "8f5be7dd72c03374926cac64ccbe5d1f8a5d9f51d142cdfd8004fdc12c53c3a3",
       "transport": {
         "type": "stdio"
       },

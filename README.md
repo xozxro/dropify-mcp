@@ -4,7 +4,7 @@
 
 [![xozxro/dropify-mcp MCP server](https://glama.ai/mcp/servers/xozxro/dropify-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xozxro/dropify-mcp)
 
-The hub for official-store product data. Prices, stock, restocks and new drops on merch products, by API or MCP.
+Dropify watches official artist and brand stores and alerts you in seconds when something drops, restocks or sells out. This server gives your agent the same view, read-only.
 
 An MCP server for [Dropify](https://dropify.cloud).
 Dropify tracks official artist and brand merch stores.

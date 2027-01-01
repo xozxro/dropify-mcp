@@ -1,7 +1,7 @@
 {
   "name": "dropify-mcp",
-  "version": "0.2.3",
-  "description": "The hub for official-store product data. Prices, stock, restocks and new drops on merch products, by API or MCP.",
+  "version": "0.2.4",
+  "description": "Dropify watches official artist and brand stores and alerts you in seconds when something drops, restocks or sells out.",
   "license": "MIT",
   "type": "module",
   "mcpName": "io.github.xozxro/dropify-mcp",

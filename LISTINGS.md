@@ -6,7 +6,7 @@ Copy for MCP directories and registries.
 
 - **Name:** dropify-mcp
 - **Title:** Dropify
-- **One-line:** The hub for official-store product data: prices, stock and restocks on merch products.
+- **One-line:** Official artist and brand merch stores: stock, restocks and drop alerts in seconds, from Dropify.
 - **Repository:** https://github.com/xozxro/dropify-mcp
 - **Homepage:** https://dropify.cloud
 - **Docs:** https://dropify.cloud/developers
@@ -19,14 +19,14 @@ Copy for MCP directories and registries.
 
 ## Short description
 
-The hub for official-store product data. Prices, stock, restocks and new drops on merch products, by API or MCP.
+Dropify watches official artist and brand stores and alerts you in seconds when something drops, restocks or sells out.
 
 ## Long description
 
-Dropify is the hub for official-store product data.
-It tracks official artist and brand merch stores.
+Dropify watches official artist and brand merch stores around the clock.
+It alerts you in seconds when something drops, restocks or sells out.
 Stores span the US, UK, EU, Canada, Australia, Japan and Korea.
-The API and MCP server read their products.
+This server lets your agent read their products.
 Each has price, currency, stock, image and store link.
 Each product's detail adds stock by size.
 A change feed lists restocks, new drops, price changes and sell-outs.

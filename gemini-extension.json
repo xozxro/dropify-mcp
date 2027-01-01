@@ -1,7 +1,7 @@
 {
   "name": "dropify",
-  "version": "0.2.3",
-  "description": "The hub for official-store product data: prices, stock and restocks on merch products. Product tools need a Dropify token.",
+  "version": "0.2.4",
+  "description": "Official artist and brand merch stores: stock, restocks and drop alerts in seconds, from Dropify. Product tools need a Dropify token.",
   "mcpServers": {
     "dropify": {
       "command": "npx",
